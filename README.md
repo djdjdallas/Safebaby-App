@@ -340,3 +340,4 @@ Proprietary - SafeBaby (c) 2025
 
 **Built with Expo + Supabase**
 **Designed for parents who care about baby food safety** 👶🥗
+# Safebaby-App
